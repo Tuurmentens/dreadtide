@@ -66,7 +66,7 @@ For a quiet start, pick **Skirmish** on **The Bay** against one **Easy** opponen
 
 - **Left-click** to select a unit or drag a box around a group. **Right-click** to move or attack.
 - Hold <kbd>Shift</kbd> to queue orders. Press <kbd>A</kbd> and click the ground to attack on the way.
-- Pan with the **arrow keys**, zoom with the **mouse wheel** and drag with the **middle mouse button** to rotate.
+- Drag with the **middle mouse button** or use the **arrow keys** to move, zoom with the **mouse wheel**, and hold **Alt** while you drag to turn the camera.
 - Press <kbd>Space</kbd> to pause or <kbd>F1</kbd> to see all controls.
 
 ## Install and update
