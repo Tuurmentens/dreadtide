@@ -1,13 +1,86 @@
-# Dreadtide
+![Dreadtide — two fleets trading fire at close range](img/dreadtide.webp)
 
-Real-time strategy with massive fleets, tank armies and air wings on one map. Play alone or with up to four people together against the computer.
+<p align="center">Dreadtide is a sci-fi real-time strategy game where you fight the computer alone or with up to three friends.</p>
 
-**[Download Dreadtide.zip](https://github.com/Tuurmentens/dreadtide/releases/latest/download/Dreadtide.zip)** (Windows, about 600 MB)
+<p align="center">
+  <a href="https://github.com/Tuurmentens/dreadtide/releases/latest/download/Dreadtide.zip"><img src="img/download.webp" width="296" alt="Download Dreadtide.zip"></a><br>
+  Windows, about 600 MB
+</p>
 
-1. Unpack the zip.
-2. Start `Dreadtide.exe`. Windows may warn that it does not know the maker: choose "More info", then "Run anyway".
-3. The menu tells you when there is a new version. "Update now" downloads only what changed.
+<p align="center">
+  <a href="#install-and-update">Install</a> ·
+  <a href="#play-with-friends">Play with friends</a> ·
+  <a href="#your-first-five-minutes">First five minutes</a>
+</p>
 
-To play together: one person picks Play with friends > Host and sends the code, the others pick Join and paste it. More in `Play with friends.txt` in the zip.
+## Choose a battle
 
-The sounds were made with AI. Skies and ground textures come from [Poly Haven](https://polyhaven.com) (CC0). Other credits are in `Licences.txt`.
+Start with **All-Out War** to command massive fleets, tank armies and air wings on one map. Pick **Fleet Battle** for two navies on open water.
+
+In **Skirmish**, mine metal, generate energy and keep your factories running. Destroy every enemy Citadel to win. Choose from seven map types and four difficulty levels from Easy to Brutal.
+
+**At sea** · A Bastion shield stops shells and missiles. Wraith torpedoes pass right under it.
+
+![Blue shield domes over warships as missiles cross the bay](img/sea.webp)
+
+**On land** · Send a Jackal ahead to scout, then move up your Paladin tanks. A nearby Supply Depot keeps them firing.
+
+![Tanks exchange fire across a forest road as an aircraft passes overhead](img/land.webp)
+
+**In the air** · Fly fighters from an Airfield or take the runway with you. Valhalla is a flying carrier with four lift engines.
+
+![Looking across the flight deck of Valhalla above the coast](img/air.webp)
+
+## How big is Atlantis?
+
+At 541 metres, this aircraft carrier is longer than eight Stiletto corvettes lined up end to end.
+
+![Atlantis passing a smaller ship in a narrow channel](img/atlantis.webp)
+
+![Ship profiles at the same scale. Stiletto 61 m, Halberd 125 m, Oblivion 303 m and Atlantis 541 m.](img/fleet.webp)
+
+Dreadtide has **142 unit types** and **29 buildings**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
+
+## Play with friends
+
+Two to four people can play together. Everyone needs the same version. You don't need an account.
+
+1. One person picks **Play with friends** → **Host**, sends everyone the same code and keeps that screen open.
+2. Everyone else picks **Play with friends** → **Join** and pastes the code.
+3. The host chooses the map and teams, then presses **Start battle**.
+
+In Skirmish, each of you has a base. In All-Out War and Fleet Battle, you command the same forces together.
+
+Your PCs connect directly, so only share the code with people you trust. See `Play with friends.txt` in the zip for help.
+
+## Your first five minutes
+
+For a quiet start, pick **Skirmish** on **The Bay** against one **Easy** opponent.
+
+1. Select a **Mason**, choose **Metal Mine** and click a white ring on land. Build three mines in all.
+2. Build two **Solar Fields** for energy. At sea, an **Artificer** can build Tidal Generators instead.
+3. Queue Paladin tanks at your **Vehicle Factory** and Aegis frigates at your **Shipyard**.
+4. Build an **Airfield** for fighters and a **Supply Depot** near the front.
+
+### Controls
+
+- **Left-click** to select a unit or drag a box around a group. **Right-click** to move or attack.
+- Hold <kbd>Shift</kbd> to queue orders. Press <kbd>A</kbd> and click the ground to attack on the way.
+- Pan with the **arrow keys**, zoom with the **mouse wheel** and drag with the **middle mouse button** to rotate.
+- Press <kbd>Space</kbd> to pause or <kbd>F1</kbd> to see all controls.
+
+## Install and update
+
+1. [Download Dreadtide.zip](https://github.com/Tuurmentens/dreadtide/releases/latest/download/Dreadtide.zip) and unpack it.
+2. Open the unpacked folder and run `Dreadtide.exe`.
+3. Windows may say it doesn't recognise the publisher. If you trust the download, choose **More info**, then **Run anyway**.
+
+The menu announces new versions. **Update now** downloads only changed files. If you need the full zip, choose **Open the download page**.
+
+**PC requirements** · Dreadtide was made and tested on Windows 11 with an RTX 4070 SUPER. Slower PCs are untested.
+
+**Known limits in 0.1.0** · Some routers block direct connections. In multiplayer, the slowest PC sets the pace and you can't change the game speed.
+
+### Credits
+
+The sounds were made with AI. Skies and ground textures come from [Poly Haven](https://polyhaven.com) (CC0). See `Licences.txt` in the zip for the other credits.
