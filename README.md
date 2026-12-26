@@ -18,7 +18,7 @@
 
 Start with **All-Out War** to command massive fleets, tank armies and air wings on one map. Pick **Fleet Battle** for two navies on open water.
 
-In **Skirmish**, mine metal, generate energy and keep your factories running. Destroy every enemy Citadel to win. Choose from seven map types and four difficulty levels from Easy to Brutal.
+In **Skirmish**, mine metal, generate energy and keep your factories running. Destroy every enemy Citadel to win. Choose where your base starts, on land or at sea. There are nine map types, including land only and sea only, and four difficulty levels from Easy to Brutal.
 
 **At sea** · A Bastion shield stops shells and missiles. Wraith torpedoes pass right under it.
 
@@ -48,9 +48,10 @@ Two to four people can play together. Everyone needs the same version. You don't
 
 1. One person picks **Play with friends** → **Host**, sends everyone the same code and keeps that screen open.
 2. Everyone else picks **Play with friends** → **Join** and pastes the code.
-3. The host chooses the map and teams, then presses **Start battle**.
+3. The host chooses the map and teams while everyone looks along and can ask for another map.
+4. In Skirmish, everyone clicks the map to pick their own starting place. Then the host presses **Start battle**.
 
-In Skirmish, each of you has a base. In All-Out War and Fleet Battle, you command the same forces together.
+In Skirmish, each of you has a base. In All-Out War and Fleet Battle, you command the same forces together. Press <kbd>V</kbd> to ping a place for your friends and <kbd>B</kbd> to go to the last ping.
 
 Your PCs connect directly, so only share the code with people you trust. See `Play with friends.txt` in the zip for help.
 
@@ -80,7 +81,7 @@ The menu announces new versions. **Update now** downloads only changed files. If
 
 **PC requirements** · Dreadtide was made and tested on Windows 11 with an RTX 4070 SUPER. Slower PCs are untested.
 
-**Known limits in 0.1.0** · Some routers block direct connections. In multiplayer, the slowest PC sets the pace and you can't change the game speed.
+**Known limits** · Some routers block direct connections. In multiplayer, the slowest PC sets the pace and you can't change the game speed.
 
 ### Credits
 
