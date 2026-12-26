@@ -1,6 +1,6 @@
 # All units and buildings
 
-Dreadtide has **143 unit types** and **31 buildings**. The pictures show the real models from the game. Click a picture to see it larger.
+Dreadtide has **144 unit types** and **33 buildings**. The pictures show the real models from the game. Click a picture to see it larger.
 
 [Back to Dreadtide](README.md)
 
@@ -16,7 +16,7 @@ Ships and submarines, from patrol boats to dreadnoughts.
 
 Scouts, tanks, artillery, air defence, trucks and engineers.
 
-![Army: Jackal, Wisp, Viper, Salamander, Owl, Fox, Lynx, Thresher, Paladin, Cinder, Voltaic, Manta, Halcyon, Ballista, Breacher, Goliath, Specter, Kodiak, Behemoth, Thumper, Hammerfall, Katana, Inferno, Mjolnir, Longbow, Judgement, Hornet, Sirocco, Talon, Argus, Prism, Castellan, Zenith, Pavise, Mule, Dray, Vulture, Badger, Atlas, Ox, Walrus, Nomad, Mammoth, Mason, Wrench, Dynamo, Sapper, Mirage, Foreman, Anvil, Samson, Apiary, Marshal, Quiver](img/units_land.webp)
+![Army: Jackal, Wisp, Viper, Salamander, Owl, Fox, Lynx, Thresher, Paladin, Cinder, Voltaic, Manta, Halcyon, Ballista, Breacher, Goliath, Specter, Kodiak, Behemoth, Thumper, Hammerfall, Katana, Inferno, Mjolnir, Petard, Longbow, Judgement, Hornet, Sirocco, Talon, Argus, Prism, Castellan, Zenith, Pavise, Mule, Dray, Vulture, Badger, Atlas, Ox, Walrus, Nomad, Mammoth, Mason, Wrench, Dynamo, Sapper, Mirage, Foreman, Anvil, Samson, Apiary, Marshal, Quiver](img/units_land.webp)
 
 ## Air force
 
@@ -40,4 +40,4 @@ Seven giants. Each one can turn a battle.
 
 Mines, power plants, factories, air bases and defences.
 
-![Buildings: Wind Turbine, Solar Field, Tidal Generator, Metal Extractor, Metal Mine, Storage Silo, Arc Tower, Supply Depot, Metal Converter, Skywall, Drone Launch Site, Bunker, Rotor Base, Vehicle Factory, Airfield, Shipyard, Forward Operating Base, SAM Site, Rampart, Sentinel, Coastal Gun, Geothermal Plant, Fusion Reactor, Heavy Vehicle Works, Heavy Air Base, Heavy Shipyard, Citadel, Giga Works, Giga Dock](img/units_buildings.webp)
+![Buildings: Wind Turbine, Solar Field, Tidal Generator, Metal Extractor, Metal Mine, Storage Silo, Arc Tower, Supply Depot, Metal Converter, Deep Extractor, Deep Mine, Skywall, Drone Launch Site, Bunker, Rotor Base, Vehicle Factory, Airfield, Shipyard, Forward Operating Base, SAM Site, Rampart, Sentinel, Coastal Gun, Geothermal Plant, Fusion Reactor, Heavy Vehicle Works, Heavy Air Base, Heavy Shipyard, Citadel, Giga Works, Giga Dock](img/units_buildings.webp)

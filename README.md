@@ -32,6 +32,10 @@ In **Skirmish**, mine metal, generate energy and keep your factories running. De
 
 ![Looking across the flight deck of Valhalla above the coast](img/air.webp)
 
+On land, every plane has its own hangar. It drives out, takes off, lands and drives back in.
+
+![Jets and a bomber roll out of the numbered hangars of a Heavy Air Base](img/airbase.webp)
+
 ## ICBMs
 
 Late in a battle you can build a launch site, or a truck that carries one missile. An ICBM is expensive, takes minutes to make and destroys almost everything within 600 metres. Only a Firmament can stop it.
@@ -46,7 +50,7 @@ At 541 metres, this aircraft carrier is longer than eight Stiletto corvettes lin
 
 ![Ship profiles at the same scale. Stiletto 61 m, Halberd 125 m, Oblivion 303 m and Atlantis 541 m.](img/fleet.webp)
 
-Dreadtide has **143 unit types** and **31 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
+Dreadtide has **144 unit types** and **33 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
 
 ## Play with friends
 
