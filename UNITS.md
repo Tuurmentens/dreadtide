@@ -34,4 +34,4 @@ Seven giants. Each one can turn a battle.
 
 Mines, power plants, factories, air bases and defences.
 
-![Buildings: Metal Extractor, Metal Mine, Wind Turbine, Solar Field, Tidal Generator, Metal Converter, Storage Silo, Arc Tower, Supply Depot, Skywall, Drone Launch Site, Bunker, Rotor Base, Vehicle Factory, Airfield, Shipyard, Forward Operating Base, SAM Site, Rampart, Sentinel, Coastal Gun, Geothermal Plant, Fusion Reactor, Heavy Vehicle Works, Heavy Air Base, Heavy Shipyard, Giga Works, Giga Dock, Citadel](img/units_buildings.webp)
+![Buildings: Wind Turbine, Solar Field, Tidal Generator, Metal Extractor, Metal Mine, Storage Silo, Arc Tower, Supply Depot, Metal Converter, Skywall, Drone Launch Site, Bunker, Rotor Base, Vehicle Factory, Airfield, Shipyard, Forward Operating Base, SAM Site, Rampart, Sentinel, Coastal Gun, Geothermal Plant, Fusion Reactor, Heavy Vehicle Works, Heavy Air Base, Heavy Shipyard, Citadel, Giga Works, Giga Dock](img/units_buildings.webp)

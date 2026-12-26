@@ -18,7 +18,7 @@
 
 Start with **All-Out War** to command massive fleets, tank armies and air wings on one map. Pick **Fleet Battle** for two navies on open water.
 
-In **Skirmish**, mine metal, generate energy and keep your factories running. Destroy every enemy Citadel to win. Choose where your base starts, on land or at sea. There are nine map types, including land only and sea only, and four difficulty levels from Easy to Brutal.
+In **Skirmish**, mine metal, generate energy and keep your factories running. Destroy every enemy Citadel to win. A battle takes about an hour: start with light units, work up to heavy ones and save for your first giant. Choose where your base starts, on land or at sea. There are nine map types, including land only and sea only, and four difficulty levels from Easy to Brutal.
 
 **At sea** · A Bastion shield stops shells and missiles. Wraith torpedoes pass right under it.
 
