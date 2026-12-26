@@ -9,6 +9,7 @@
 
 <p align="center">
   <a href="#install-and-update">Install</a> ·
+  <a href="UNITS.md">All units</a> ·
   <a href="#play-with-friends">Play with friends</a> ·
   <a href="#your-first-five-minutes">First five minutes</a>
 </p>
@@ -39,7 +40,7 @@ At 541 metres, this aircraft carrier is longer than eight Stiletto corvettes lin
 
 ![Ship profiles at the same scale. Stiletto 61 m, Halberd 125 m, Oblivion 303 m and Atlantis 541 m.](img/fleet.webp)
 
-Dreadtide has **142 unit types** and **29 buildings**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
+Dreadtide has **142 unit types** and **29 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
 
 ## Play with friends
 

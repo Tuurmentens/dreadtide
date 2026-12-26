@@ -1,0 +1,37 @@
+# All units and buildings
+
+Dreadtide has **142 unit types** and **29 buildings**. The pictures show the real models from the game. Click a picture to see it larger.
+
+[Back to Dreadtide](README.md)
+
+[Navy](#navy) · [Army](#army) · [Air force](#air-force) · [Giga units](#giga-units) · [Buildings](#buildings)
+
+## Navy
+
+Ships and submarines, from patrol boats to dreadnoughts.
+
+![Navy: Gnat, Stiletto, Artificer, Thistle, Barracuda, Magpie, Listener, Scorpion, Aegis, Skimmer, Cudgel, Pike, Moray, Samaritan, Cornucopia, Drover, Halberd, Wraith, Thunderhead, Architect, Harpooner, Falchion, Hailstorm, Warden, Hive, Bastion, Paragon, Solaris, Tempest, Stormcaller, Exodus, Javelin, Kraken, Kestrel, Ironside, Comet, Colossus, Marauder, Abyss, Falconer, Warlord, Leviathan, Sovereign, Oblivion](img/units_navy.webp)
+
+## Army
+
+Scouts, tanks, artillery, air defence, trucks and engineers.
+
+![Army: Jackal, Wisp, Viper, Salamander, Owl, Fox, Lynx, Thresher, Paladin, Cinder, Voltaic, Manta, Halcyon, Ballista, Breacher, Goliath, Specter, Kodiak, Behemoth, Thumper, Hammerfall, Katana, Inferno, Mjolnir, Longbow, Judgement, Hornet, Sirocco, Talon, Argus, Prism, Castellan, Zenith, Pavise, Mule, Dray, Vulture, Badger, Atlas, Ox, Walrus, Nomad, Mammoth, Mason, Wrench, Dynamo, Sapper, Mirage, Foreman, Anvil, Samson, Apiary, Marshal, Quiver](img/units_land.webp)
+
+## Air force
+
+Fighters, bombers, ground attack, helicopters and drones.
+
+![Air force: Shrike, Swift, Peregrine, Kite, Gyrfalcon, Nightjar, Condor, Hammerhead, Stoop, Gannet, Corsair, Harbinger, Arbalest, Shade, Wasp, Dragonfly, Boar, Phoenix, Rhino, Firelance, Broadsword, Dragonet, Pelican, Courier, Kingfisher, Mantis, Stork, Minotaur, Roc, Mote, Midge, Stinger, Tinker, Quill, Locust, Lammergeier, Maul](img/units_airforce.webp)
+
+## Giga units
+
+Seven giants. Each one can turn a battle.
+
+![Giga units: Hephaestus, Earthshaker, Jotun, Valhalla, Stratos, Atlantis, Ragnarok](img/units_giga.webp)
+
+## Buildings
+
+Mines, power plants, factories, air bases and defences.
+
+![Buildings: Metal Extractor, Metal Mine, Wind Turbine, Solar Field, Tidal Generator, Metal Converter, Storage Silo, Arc Tower, Supply Depot, Skywall, Drone Launch Site, Bunker, Rotor Base, Vehicle Factory, Airfield, Shipyard, Forward Operating Base, SAM Site, Rampart, Sentinel, Coastal Gun, Geothermal Plant, Fusion Reactor, Heavy Vehicle Works, Heavy Air Base, Heavy Shipyard, Giga Works, Giga Dock, Citadel](img/units_buildings.webp)
