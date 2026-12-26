@@ -32,6 +32,12 @@ In **Skirmish**, mine metal, generate energy and keep your factories running. De
 
 ![Looking across the flight deck of Valhalla above the coast](img/air.webp)
 
+## ICBMs
+
+Late in a battle you can build a launch site, or a truck that carries one missile. An ICBM is expensive, takes minutes to make and destroys almost everything within 600 metres. Only a Firmament can stop it.
+
+![A mushroom cloud rises above a base on the coast](img/icbm.webp)
+
 ## How big is Atlantis?
 
 At 541 metres, this aircraft carrier is longer than eight Stiletto corvettes lined up end to end.
@@ -40,7 +46,7 @@ At 541 metres, this aircraft carrier is longer than eight Stiletto corvettes lin
 
 ![Ship profiles at the same scale. Stiletto 61 m, Halberd 125 m, Oblivion 303 m and Atlantis 541 m.](img/fleet.webp)
 
-Dreadtide has **142 unit types** and **29 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
+Dreadtide has **143 unit types** and **31 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
 
 ## Play with friends
 
@@ -52,6 +58,8 @@ Two to four people can play together. Everyone needs the same version. You don't
 4. In Skirmish, everyone clicks the map to pick their own starting place. Then the host presses **Start battle**.
 
 In Skirmish, each of you has a base. In All-Out War and Fleet Battle, you command the same forces together. Press <kbd>V</kbd> to ping a place for your friends and <kbd>B</kbd> to go to the last ping.
+
+If the connection breaks, or your game closes, press **Join again** to come back into the same battle.
 
 Your PCs connect directly, so only share the code with people you trust. See `Play with friends.txt` in the zip for help.
 
