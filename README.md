@@ -1,4 +1,4 @@
-![Dreadtide — two fleets trading fire at close range](img/dreadtide.webp)
+![Dreadtide: a battleship fires its main guns](img/dreadtide.webp)
 
 <p align="center">Dreadtide is a sci-fi real-time strategy game where you fight the computer alone or with up to three friends.</p>
 
@@ -25,7 +25,7 @@ In **Skirmish**, mine metal, generate energy and keep your factories running. De
 
 **On land** · Send a Jackal ahead to scout, then move up your Paladin tanks. A nearby Supply Depot keeps them firing.
 
-![Tanks exchange fire across a forest road as an aircraft passes overhead](img/land.webp)
+![Tanks fire from the edge of a wood while aircraft fight overhead](img/land.webp)
 
 **In the air** · Fly fighters from an Airfield or take the runway with you. Valhalla is a flying carrier with four lift engines.
 
@@ -35,7 +35,7 @@ In **Skirmish**, mine metal, generate energy and keep your factories running. De
 
 At 541 metres, this aircraft carrier is longer than eight Stiletto corvettes lined up end to end.
 
-![Atlantis passing a smaller ship in a narrow channel](img/atlantis.webp)
+![Atlantis and its escorts leaving the bay](img/atlantis.webp)
 
 ![Ship profiles at the same scale. Stiletto 61 m, Halberd 125 m, Oblivion 303 m and Atlantis 541 m.](img/fleet.webp)
 
