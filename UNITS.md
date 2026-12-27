@@ -1,6 +1,6 @@
 # All units and buildings
 
-Dreadtide has **144 unit types** and **33 buildings**. The pictures show the real models from the game. Click a picture to see it larger.
+Dreadtide has **148 unit types** and **33 buildings**. The pictures show the real models from the game. Click a picture to see it larger.
 
 [Back to Dreadtide](README.md)
 
@@ -22,7 +22,7 @@ Scouts, tanks, artillery, air defence, trucks and engineers.
 
 Fighters, bombers, ground attack, helicopters and drones.
 
-![Air force: Shrike, Swift, Peregrine, Kite, Gyrfalcon, Nightjar, Condor, Hammerhead, Stoop, Gannet, Corsair, Harbinger, Arbalest, Shade, Wasp, Dragonfly, Boar, Phoenix, Rhino, Firelance, Broadsword, Dragonet, Pelican, Courier, Kingfisher, Mantis, Stork, Minotaur, Roc, Mote, Midge, Stinger, Tinker, Quill, Locust, Lammergeier, Maul](img/units_airforce.webp)
+![Air force: Shrike, Swift, Peregrine, Kite, Gyrfalcon, Nightjar, Condor, Hammerhead, Stoop, Gannet, Corsair, Harbinger, Arbalest, Shade, Wasp, Dragonfly, Boar, Phoenix, Rhino, Firelance, Broadsword, Dragonet, Pelican, Courier, Kingfisher, Mantis, Stork, Minotaur, Roc, Mosquito, Mote, Midge, Stinger, Tinker, Quill, Buzzard, Tern, Cicada, Locust, Lammergeier, Maul](img/units_airforce.webp)
 
 ## ICBMs
 
