@@ -54,7 +54,7 @@ At 541 metres, this aircraft carrier is longer than eight Stiletto corvettes lin
 
 ![Ship profiles at the same scale. Stiletto 61 m, Halberd 125 m, Oblivion 303 m and Atlantis 541 m.](img/fleet.webp)
 
-Dreadtide has **148 unit types** and **33 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
+Dreadtide has **148 unit types** and **41 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
 
 ## Play with friends
 
@@ -86,7 +86,7 @@ For a quiet start, pick **Skirmish** on **The Bay** against one **Easy** opponen
 - Drag with the **right mouse button** to spread the selected units along a line.
 - Hold <kbd>Shift</kbd> to queue orders. Press <kbd>A</kbd> and click the ground to attack on the way.
 - Drag with the **middle mouse button** or use the **arrow keys** to move, zoom with the **mouse wheel**, and hold **Alt** while you drag to turn the camera.
-- Press <kbd>Space</kbd> to pause or <kbd>F1</kbd> to see all controls.
+- Press <kbd>Space</kbd> to pause or <kbd>F1</kbd> to see all controls. You can choose your own keys in **Settings**.
 
 ## Install and update
 

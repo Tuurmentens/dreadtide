@@ -1,6 +1,6 @@
 # All units and buildings
 
-Dreadtide has **148 unit types** and **33 buildings**. The pictures show the real models from the game. Click a picture to see it larger.
+Dreadtide has **148 unit types** and **41 buildings**. The pictures show the real models from the game. Click a picture to see it larger.
 
 [Back to Dreadtide](README.md)
 
@@ -40,4 +40,4 @@ Seven giants. Each one can turn a battle.
 
 Mines, power plants, factories, air bases and defences.
 
-![Buildings: Wind Turbine, Solar Field, Tidal Generator, Metal Extractor, Metal Mine, Storage Silo, Arc Tower, Supply Depot, Metal Converter, Deep Extractor, Deep Mine, Skywall, Drone Launch Site, Bunker, Rotor Base, Vehicle Factory, Airfield, Shipyard, Forward Operating Base, SAM Site, Rampart, Sentinel, Coastal Gun, Geothermal Plant, Fusion Reactor, Heavy Vehicle Works, Heavy Air Base, Heavy Shipyard, Citadel, Giga Works, Giga Dock](img/units_buildings.webp)
+![Buildings: Wind Turbine, Sonar Buoy, Solar Field, Tidal Generator, Radar Tower, Metal Extractor, Metal Mine, Storage Silo, Arc Tower, Supply Depot, Metal Converter, Gatling Post, Flak Tower, Deep Extractor, Deep Mine, Skywall, Drone Launch Site, Bunker, Torpedo Platform, Rotor Base, Vehicle Factory, Airfield, Shipyard, Forward Operating Base, SAM Site, Floating SAM, Rampart, Sentinel, Howitzer, Coastal Gun, Geothermal Plant, Fusion Reactor, Heavy Vehicle Works, Heavy Air Base, Heavy Shipyard, Fortress Gun, Citadel, Giga Works, Giga Dock](img/units_buildings.webp)
