@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/Tuurmentens/dreadtide/releases/latest/download/Dreadtide.zip"><img src="img/download.webp" width="296" alt="Download Dreadtide.zip"></a><br>
-  Windows, about 600 MB
+  Windows, about 650 MB
 </p>
 
 <p align="center">
@@ -18,7 +18,9 @@
 
 Start with **All-Out War** to command massive fleets, tank armies and air wings on one map. Pick **Fleet Battle** for two navies on open water.
 
-In **Skirmish**, mine metal, generate energy and keep your factories running. Destroy every enemy Citadel to win. A battle takes about an hour: start with light units, work up to heavy ones and save for your first giant. Choose where your base starts, on land or at sea. There are nine map types, including land only and sea only, and four difficulty levels from Easy to Brutal.
+In **Skirmish**, mine metal, generate energy and keep your factories running. Destroy every enemy Citadel to win. A battle takes an hour or more: start with light units, work up to heavy ones and save for your first giant. Choose where your base starts, on land or at sea. There are nine map types, including land only and sea only, and four difficulty levels from Easy to Brutal.
+
+Want a quiet start? Choose 5 or 10 minutes of peace: a border runs across the middle and nobody sees what the other side builds. You can also choose what everyone starts with, up to a complete fleet.
 
 **At sea** · A Bastion shield stops shells and missiles. Wraith torpedoes pass right under it.
 
@@ -40,9 +42,21 @@ The Stratos is a flying battleship. Four heavy guns and two sky beams hang under
 
 ![A Stratos fires down at a group of warships](img/stratos.webp)
 
+## Build a real base
+
+Drag a line and your engineers build a concrete wall. Put bunkers and coastal guns in it, and gates that sink into the ground for your own vehicles. Lay mines and hedgehogs in front.
+
+![A concrete wall with bunkers in it and a giant gate](img/wall.webp)
+
+A Shield Generator puts one big dome over your base. It runs on energy, so build enough power.
+
+![An orange shield dome covers the middle of a base on the coast](img/shield.webp)
+
+The computer builds bases like this too: these two pictures show its work.
+
 ## ICBMs
 
-Late in a battle you can build a launch site, or a truck that carries one missile. An ICBM is expensive, takes minutes to make and destroys almost everything within 600 metres. Only a Firmament can stop it.
+Late in a battle you can build a launch site, or a truck that carries one missile. An ICBM needs uranium from a Uranium Mine, takes minutes to make and destroys almost everything within 600 metres. Only a Firmament can stop it, one missile at a time.
 
 ![A mushroom cloud rises above a base on the coast](img/icbm.webp)
 
@@ -54,7 +68,7 @@ At 541 metres, this aircraft carrier is longer than eight Stiletto corvettes lin
 
 ![Ship profiles at the same scale. Stiletto 61 m, Halberd 125 m, Oblivion 303 m and Atlantis 541 m.](img/fleet.webp)
 
-Dreadtide has **148 unit types** and **41 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
+Dreadtide has **148 unit types** and **51 buildings**. **[See them all](UNITS.md)**. Atlantis, Valhalla and the battleship Ragnarok are three of the seven Giga units.
 
 ## Play with friends
 
@@ -76,7 +90,7 @@ Your PCs connect directly, so only share the code with people you trust. See `Pl
 For a quiet start, pick **Skirmish** on **The Bay** against one **Easy** opponent.
 
 1. Select a **Mason**, choose **Metal Mine** and click a white ring on land. Build three mines in all.
-2. Build two **Solar Fields** for energy. At sea, an **Artificer** can build Tidal Generators instead.
+2. Build two **Solar Fields** for energy. When the energy bar turns red, build more. At sea, an **Artificer** can build Tidal Generators instead.
 3. Queue Paladin tanks at your **Vehicle Factory** and Aegis frigates at your **Shipyard**.
 4. Build an **Airfield** for fighters and a **Supply Depot** near the front.
 
