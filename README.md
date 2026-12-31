@@ -26,6 +26,10 @@ Want a quiet start? Choose 5 or 10 minutes of peace: a border runs across the mi
 
 ![Blue shield domes over warships as missiles cross the bay](img/sea.webp)
 
+Hulls, guns and explosions move the water. Every ship leaves a wake that stays behind on the sea.
+
+![Two fleets fight at close range, each ship with a white wake behind it](img/battle.webp)
+
 **On land** · Send a Jackal ahead to scout, then move up your Paladin tanks. A nearby Supply Depot keeps them firing.
 
 ![Tanks fire from the edge of a wood while aircraft fight overhead](img/land.webp)
@@ -52,7 +56,7 @@ A Shield Generator puts one big dome over your base. It runs on energy, so build
 
 ![An orange shield dome covers the middle of a base on the coast](img/shield.webp)
 
-The computer builds bases like this too: these two pictures show its work.
+The computer builds bases like this too: these two pictures show its work. Light units hardly scratch its armoured guns, so bring heavy units, siege units or a giant.
 
 ## ICBMs
 
